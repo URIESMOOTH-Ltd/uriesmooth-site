@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hub — Uriesmooth Group</title>
+  <meta name="description" content="Every Uriesmooth product in one place, listed with its real status.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="/">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-name">Uriesmooth Group</span>
+      </a>
+      <nav aria-label="Primary">
+        <ul class="nav">
+          <li><a href="hub.html" aria-current="page">Hub</a></li>
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="index.html#security">Security</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="hero">
+      <div class="wrap">
+        <p class="eyebrow">Hub</p>
+        <h1>Every product, one front door.</h1>
+        <p class="lede">
+          Everything Uriesmooth Group builds, in one place. Each entry shows its
+          real status — we list a product when it exists, not when it is planned.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+
+        <div class="filters" role="group" aria-label="Filter products by status">
+          <button class="chip is-active" data-filter="all">All</button>
+          <button class="chip" data-filter="live">Live</button>
+          <button class="chip" data-filter="development">In development</button>
+          <button class="chip" data-filter="planned">Planned</button>
+        </div>
+
+        <div id="app-grid" class="grid"></div>
+
+        <p id="app-empty" class="empty-state" hidden>
+          Nothing here yet. Products appear as they reach this status.
+        </p>
+
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="wrap narrow">
+        <h2>About the hub</h2>
+        <p>
+          The hub is the index of everything we build. Products are added when
+          they are available to use, and their status is kept accurate rather
+          than aspirational.
+        </p>
+        <p class="callout">
+          If a product is not listed here, it is not yet available. We do not
+          publish a roadmap of things we have not built.
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div>
+        <p class="footer-brand">Uriesmooth Group</p>
+        <p class="muted">
+          A company in formation. Registration in progress with the Corporate
+          Affairs Commission, Nigeria.
+        </p>
+      </div>
+      <div class="footer-meta">
+        <p class="muted">&copy; <span id="year">2026</span> Uriesmooth Group</p>
+        <p class="muted">
+          <a href="mailto:info@uriesmooth.org">info@uriesmooth.org</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="apps.js"></script>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
