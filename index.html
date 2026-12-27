@@ -1,176 +1,221 @@
+cd ~/uriesmooth-ltd.github.io && cp index.html index.html.bak 2>/dev/null; cat > index.html <<'HTMLEOF'
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Uriesmooth Group — Software and technology services</title>
-  <meta name="description" content="Uriesmooth Group builds software, digital products and technology services for international markets. A company in formation, completing registration in Nigeria.">
-  <meta property="og:title" content="Uriesmooth Group">
-  <meta property="og:description" content="Software, digital products and technology services for international markets.">
-  <meta property="og:type" content="website">
-  <link rel="stylesheet" href="styles.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Uriesmooth Group — Technology built for international markets</title>
+<meta name="description" content="Uriesmooth Group designs and builds software, digital products and technology services.">
+<style>
+  :root{
+    --bg:#070b14; --surface:#0e1420; --border:#1c2536;
+    --text:#e8edf7; --muted:#8b97ad;
+    --accent:#3b82f6; --accent-soft:rgba(59,130,246,.12);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    background:var(--bg); color:var(--text); line-height:1.6;
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+  a{color:inherit;text-decoration:none}
+
+  header{
+    position:sticky; top:0; z-index:50;
+    background:rgba(7,11,20,.85);
+    -webkit-backdrop-filter:blur(12px); backdrop-filter:blur(12px);
+    border-bottom:1px solid var(--border);
+  }
+  .nav{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px}
+  .brand .dot{width:10px;height:10px;border-radius:3px;background:var(--accent)}
+  .nav ul{display:flex;gap:28px;list-style:none;font-size:14px;color:var(--muted)}
+  .nav ul a:hover{color:var(--text)}
+  @media(max-width:640px){.nav ul{display:none}}
+
+  .hero{padding:88px 0 64px;border-bottom:1px solid var(--border)}
+  .badge{
+    display:inline-block;font-size:11px;font-weight:700;letter-spacing:.12em;
+    color:#7fb0ff;background:var(--accent-soft);
+    border:1px solid rgba(59,130,246,.35);
+    padding:7px 14px;border-radius:999px;margin-bottom:28px;
+  }
+  h1{font-size:clamp(34px,6vw,58px);line-height:1.08;letter-spacing:-.03em;font-weight:800;max-width:16ch}
+  .lede{margin-top:26px;max-width:60ch;color:var(--muted);font-size:clamp(15px,2.2vw,18px)}
+  .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
+  .btn{
+    display:inline-block;padding:14px 26px;border-radius:10px;
+    font-weight:600;font-size:15px;border:1px solid transparent;
+    transition:transform .15s ease,opacity .15s ease;
+  }
+  .btn:hover{transform:translateY(-1px)}
+  .btn-primary{background:var(--accent);color:#fff}
+  .btn-primary:hover{opacity:.9}
+  .btn-ghost{border-color:var(--border);color:var(--text)}
+  .btn-ghost:hover{border-color:#2c3a52}
+
+  section{padding:72px 0;border-bottom:1px solid var(--border)}
+  h2{font-size:clamp(24px,3.4vw,32px);letter-spacing:-.02em;font-weight:700;margin-bottom:8px}
+  .sub{color:var(--muted);font-size:15px;margin-bottom:36px}
+
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+  .card{
+    display:block;background:var(--surface);border:1px solid var(--border);
+    border-radius:14px;padding:24px;
+    transition:border-color .18s ease,transform .18s ease;
+  }
+  .card:hover{border-color:#2f4260;transform:translateY(-2px)}
+  .card h3{font-size:17px;font-weight:700;margin-bottom:8px;display:flex;align-items:center;gap:8px}
+  .card p{color:var(--muted);font-size:14px}
+  .tag{
+    font-size:10px;font-weight:700;letter-spacing:.08em;
+    color:#7fb0ff;background:var(--accent-soft);
+    padding:3px 8px;border-radius:5px;
+  }
+  .tag-soon{color:#c9a227;background:rgba(201,162,39,.12)}
+
+  footer{padding:48px 0;color:var(--muted);font-size:13px}
+  .foot{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center}
+  .foot a:hover{color:var(--text)}
+</style>
 </head>
 <body>
 
-  <a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="/"><span class="dot"></span>Uriesmooth Group</a>
+    <nav>
+      <ul>
+        <li><a href="#hub">Hub</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#security">Security</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
 
-  <header class="site-header">
-    <div class="wrap header-inner">
-      <a class="brand" href="/">
-        <span class="brand-mark" aria-hidden="true"></span>
-        <span class="brand-name">Uriesmooth Group</span>
-      </a>
-      <nav aria-label="Primary">
-        <ul class="nav">
-          <li><a href="hub.html">Hub</a></li>
-          <li><a href="#products">Products</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#security">Security</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-      </nav>
+<main>
+
+  <div class="wrap hero">
+    <span class="badge">COMPANY IN FORMATION</span>
+    <h1>Technology built for international markets.</h1>
+    <p class="lede">
+      Uriesmooth Group designs and builds software, digital products and technology
+      services. We are completing company registration in Nigeria, and we publish
+      what is live rather than what is planned.
+    </p>
+    <div class="actions">
+      <a class="btn btn-primary" href="#hub">Open the hub</a>
+      <a class="btn btn-ghost" href="#contact">Get in touch</a>
     </div>
-  </header>
+  </div>
 
-  <main id="main">
+  <section id="hub">
+    <div class="wrap">
+      <h2>The hub</h2>
+      <p class="sub">Everything we run, in one place.</p>
+      <div class="grid">
 
-    <section class="hero">
-      <div class="wrap">
-        <p class="eyebrow">Company in formation</p>
-        <h1>Technology built for international markets.</h1>
-        <p class="lede">
-          Uriesmooth Group designs and builds software, digital products and
-          technology services. We are completing company registration in
-          Nigeria, and we publish what is live rather than what is planned.
-        </p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="hub.html">Open the hub</a>
-          <a class="btn btn-ghost" href="#contact">Get in touch</a>
-        </div>
-      </div>
-    </section>
+        <a class="card" href="https://astra.uriesmooth.org" target="_blank" rel="noopener">
+          <h3>Astra <span class="tag">LIVE</span></h3>
+          <p>AI assistant — ask anything.</p>
+        </a>
 
-    <section id="products" class="section">
-      <div class="wrap">
-        <h2>Products</h2>
-        <p class="section-lede">
-          Everything below is listed with its real status. We add products here
-          when they are available to use, not before.
-        </p>
+        <a class="card" href="https://account.uriesmooth.org" target="_blank" rel="noopener">
+          <h3>Account</h3>
+          <p>Manage your Uriesmooth identity and access.</p>
+        </a>
 
-        <div class="grid">
-          <article class="card">
-            <div class="card-head">
-              <h3>AstraAI</h3>
-              <span class="badge badge-dev">In development</span>
-            </div>
-            <p>
-              An AI assistant platform for research, drafting and analysis,
-              built to run on edge infrastructure.
-            </p>
-          </article>
+        <a class="card" href="https://docs.uriesmooth.org" target="_blank" rel="noopener">
+          <h3>Documentation</h3>
+          <p>Guides, references and integration notes.</p>
+        </a>
 
-          <article class="card">
-            <div class="card-head">
-              <h3>Astra Jobs</h3>
-              <span class="badge badge-dev">In development</span>
-            </div>
-            <p>
-              A background job processing service for reliable, queued task
-              execution across distributed workloads.
-            </p>
-          </article>
+        <a class="card" href="https://help.uriesmooth.org" target="_blank" rel="noopener">
+          <h3>Help centre</h3>
+          <p>Answers to common questions.</p>
+        </a>
 
-          <article class="card">
-            <div class="card-head">
-              <h3>Uriesmooth Group Platform</h3>
-              <span class="badge badge-live">Live</span>
-            </div>
-            <p>
-              The company site and product index — the page you are reading.
-            </p>
-          </article>
-        </div>
-
-        <p class="hub-cta">
-          <a class="btn btn-ghost" href="hub.html">See everything in the hub</a>
-        </p>
-      </div>
-    </section>
-
-    <section id="about" class="section section-alt">
-      <div class="wrap narrow">
-        <h2>About</h2>
-        <p>
-          Uriesmooth Group is the brand under which UriesmoothTech Limited
-          operates. The company is currently completing registration with the
-          Corporate Affairs Commission in Nigeria.
-        </p>
-        <p>
-          Until that registration completes, we describe ourselves as a company
-          in formation. We do not represent ourselves as an incorporated entity,
-          and we do not publish a registration number we do not yet hold.
-        </p>
-        <p>
-          Our work is built for international use, while our legal, tax and
-          regulatory obligations are assessed market by market.
-        </p>
-      </div>
-    </section>
-
-    <section id="security" class="section">
-      <div class="wrap narrow">
-        <h2>Security</h2>
-        <p>
-          We apply a consistent baseline across our systems: named accounts with
-          multi-factor authentication, least-privilege access, encrypted
-          connections, protected backups, logging, and periodic access reviews.
-        </p>
-        <p class="callout">
-          We hold no security certifications. When we obtain one, we will name
-          the certification, its scope and its validity period.
-        </p>
-      </div>
-    </section>
-
-    <section id="contact" class="section section-alt">
-      <div class="wrap narrow">
-        <h2>Contact</h2>
-        <p>
-          For enquiries, partnerships or support:
-        </p>
-        <p class="contact-line">
-          <a href="mailto:info@uriesmooth.org">info@uriesmooth.org</a>
-        </p>
-        <p class="muted">
-          We aim to respond within two business days.
-        </p>
-      </div>
-    </section>
-
-  </main>
-
-  <footer class="site-footer">
-    <div class="wrap footer-inner">
-      <div>
-        <p class="footer-brand">Uriesmooth Group</p>
-        <p class="muted">
-          A company in formation. Registration in progress with the Corporate
-          Affairs Commission, Nigeria.
-        </p>
-      </div>
-      <div class="footer-meta">
-        <p class="muted">&copy; <span id="year">2026</span> Uriesmooth Group</p>
-        <p class="muted">
-          <a href="mailto:info@uriesmooth.org">info@uriesmooth.org</a>
-        </p>
       </div>
     </div>
-  </footer>
+  </section>
 
-  <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
-  </script>
+  <section id="products">
+    <div class="wrap">
+      <h2>Products</h2>
+      <p class="sub">What we have shipped, and what is next.</p>
+      <div class="grid">
+
+        <a class="card" href="https://astra.uriesmooth.org" target="_blank" rel="noopener">
+          <h3>Astra <span class="tag">LIVE</span></h3>
+          <p>An AI assistant for research, writing and everyday questions.</p>
+        </a>
+
+        <a class="card" href="https://app.uriesmooth.org" target="_blank" rel="noopener">
+          <h3>Platform</h3>
+          <p>The core workspace for Uriesmooth services.</p>
+        </a>
+
+        <div class="card">
+          <h3>Drive <span class="tag tag-soon">SOON</span></h3>
+          <p>Storage and file sharing for teams.</p>
+        </div>
+
+        <div class="card">
+          <h3>Meet <span class="tag tag-soon">SOON</span></h3>
+          <p>Real-time communication built on open standards.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="security">
+    <div class="wrap">
+      <h2>Security</h2>
+      <p class="sub">How we protect what you put in.</p>
+      <div class="grid">
+        <div class="card">
+          <h3>Encrypted in transit</h3>
+          <p>All traffic is served over TLS through Cloudflare.</p>
+        </div>
+        <div class="card">
+          <h3>Least privilege</h3>
+          <p>Services hold only the access they need to operate.</p>
+        </div>
+        <div class="card">
+          <h3>Published, not promised</h3>
+          <p>We list what is live. Anything else is marked as planned.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <h2>Contact</h2>
+      <p class="sub">We reply to everything.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="mailto:hello@uriesmooth.org">hello@uriesmooth.org</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>&copy; 2026 Uriesmooth Group. Company in formation, Nigeria.</span>
+    <span>
+      <a href="https://docs.uriesmooth.org">Docs</a> &nbsp;·&nbsp;
+      <a href="https://help.uriesmooth.org">Help</a>
+    </span>
+  </div>
+</footer>
 
 </body>
 </html>
+HTMLEOF
